@@ -5,19 +5,19 @@ const Skills = () => {
   const skillCategories = [
     {
       title: "Backend",
-      skills: ["PHP", "Laravel", "CodeIgniter 4", "Python (dasar)", "REST API (dasar)"]
+      skills: ["PHP", "Laravel", "CodeIgniter 4", "Filament", "Python (dasar)", "REST API (dasar)", "Autentikasi & RBAC", "Keamanan Web (CSRF/XSS)"]
     },
     {
       title: "Frontend",
-      skills: ["JavaScript", "React JS", "HTML", "CSS", "Tailwind CSS", "Bootstrap"]
+      skills: ["JavaScript", "React JS", "Next.js", "HTML", "CSS", "Tailwind CSS", "Alpine.js", "Bootstrap", "Leaflet.js"]
     },
     {
       title: "Database",
-      skills: ["MySQL", "Perancangan skema", "Normalisasi"]
+      skills: ["MySQL", "Perancangan skema", "Normalisasi", "Query Builder", "Transaksi Database"]
     },
     {
       title: "Alat & Konsep",
-      skills: ["Git/GitHub", "Analisis kebutuhan", "ERP (dasar)", "Data Mining (dasar)"]
+      skills: ["Git/GitHub", "Deployment cPanel & SSL", "Technical SEO", "PHPUnit", "Analisis kebutuhan", "ERP (dasar)", "Data Mining (dasar)"]
     }
   ];
 

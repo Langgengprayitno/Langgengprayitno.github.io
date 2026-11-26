@@ -20,7 +20,7 @@ const Projects = () => {
       problem: "Data kenaikan gaji berkala dikelola manual sehingga proses input dan pelaporan memakan banyak waktu.",
       solution: "Membangun aplikasi web untuk mendigitalkan dan menstrukturkan input data pegawai, kenaikan gaji, serta pelaporan.",
       tech: ["CodeIgniter 4", "MySQL", "PHP"],
-      github: "https://github.com/Langgengprayitno",
+      github: "https://github.com/Langgengprayitno/SIM-KGB",
       demo: "",
       isUpcoming: false
     },
@@ -37,6 +37,28 @@ const Projects = () => {
     },
     {
       id: 4,
+      title: "BocahLabs: Website Layanan Jasa Pembuatan Website",
+      role: "Fullstack Web Developer",
+      problem: "Layanan jasa pembuatan website membutuhkan situs profesional yang dwibahasa, ramah SEO, dan mampu menjaring calon klien (lead) dengan mudah, plus panel admin agar konten dan lead bisa dikelola tanpa mengubah kode.",
+      solution: "Membangun website Laravel 11 dwibahasa (ID/EN) dengan mode gelap/terang, modal brief yang menyusun pesan WhatsApp dan menyimpan lead (CSRF, throttling, honeypot), serta panel admin Filament untuk paket, FAQ, kode marketing, dan manajemen leads (filter & ekspor CSV). Dilengkapi SEO (JSON-LD, sitemap), caching query, dan PHPUnit Feature Tests.",
+      tech: ["Laravel 11", "MySQL", "Filament v3", "Tailwind CSS", "Alpine.js"],
+      github: "https://github.com/Langgengprayitno/bocahlabs-web",
+      demo: "",
+      isUpcoming: false
+    },
+    {
+      id: 5,
+      title: "SimpleLearn: Platform E-Learning Sederhana",
+      role: "Fullstack Web Developer (Technical Assessment)",
+      problem: "Instruktur membutuhkan cara mengelola course, kurikulum lesson, dan video pembelajaran, sementara video hanya boleh diakses oleh pengguna yang berhak.",
+      solution: "Membangun aplikasi Laravel 12 dengan area Admin (CRUD course & lesson, reorder drag-and-drop, unggah video asinkron dengan progress bar) dan area Student (katalog course, pemutar video). Video disimpan di private storage dan di-stream lewat endpoint terotorisasi (HTTP Range 206), dengan 12 automated feature test dan dokumentasi ERD serta sequence diagram.",
+      tech: ["Laravel 12", "MySQL", "Blade", "Tailwind CSS", "Alpine.js", "PHPUnit"],
+      github: "https://github.com/Langgengprayitno/Simple-E-Learning",
+      demo: "",
+      isUpcoming: false
+    },
+    {
+      id: 6,
       title: "Proyek Berikutnya: Laravel REST API + React",
       role: "Fullstack Developer",
       problem: "Tahap perencanaan dan riset kebutuhan sistem.",

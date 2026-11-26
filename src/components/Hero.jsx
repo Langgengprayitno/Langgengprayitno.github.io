@@ -3,7 +3,7 @@ import React from 'react';
 import profilImg from '../assets/aku1.png';
 
 const Hero = () => {
-  const cvUrl = `${import.meta.env.BASE_URL}CV_Langgeng_Prayitno_ATS.pdf`;
+  const cvUrl = `${import.meta.env.BASE_URL}CV_Langgeng_Prayitno.pdf`;
 
   return (
     <section id="beranda" className="relative pt-32 pb-20 md:pt-40 md:pb-28 flex items-center min-h-screen overflow-hidden transition-colors duration-300">
