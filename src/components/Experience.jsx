@@ -1,7 +1,18 @@
-import React from 'react';
 
 const Experience = () => {
   const experiences = [
+    {
+      id: 0,
+      type: "work",
+      title: "Fullstack Web Developer (Proyek Klien)",
+      place: "Fajar Transport Jogja, pikniklagiyuk.com",
+      date: "2026",
+      points: [
+        "Membangun website company profile dan CMS admin custom (13 modul CRUD) dengan CodeIgniter 4, PHP 8.2, dan MySQL.",
+        "Mengimplementasikan peta wisata Leaflet.js, pemesanan langsung ke WhatsApp, serta pengamanan CSRF, throttling login, validasi MIME gambar, dan honeypot.",
+        "Deploy ke cPanel dengan SSL dan optimasi Technical SEO: Schema.org JSON-LD, sitemap XML dinamis, Google Search Console."
+      ]
+    },
     {
       id: 1,
       type: "work", // Untuk membedakan ikon/warna jika diperlukan
@@ -21,7 +32,7 @@ const Experience = () => {
       title: "S1 Sistem Informasi",
       place: "Universitas Respati Yogyakarta",
       date: "2022 - 2026",
-      points: []
+      points: ["IPK 3,68 / 4,00"]
     },
     {
       id: 3,

@@ -1,6 +1,7 @@
 name: Deploy Portofolio ke GitHub Pages
 
 on:
+  workflow_dispatch:
   # Akan otomatis berjalan setiap kali ada push ke branch 'main'
   push:
     branches: ['main']
@@ -33,7 +34,7 @@ jobs:
           cache: 'npm'
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Build project
         run: npm run build

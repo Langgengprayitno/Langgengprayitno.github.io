@@ -1,5 +1,4 @@
 // File: src/components/Hero.jsx
-import React from 'react';
 import profilImg from '../assets/aku1.png';
 
 const Hero = () => {
@@ -27,6 +26,12 @@ const Hero = () => {
               className="px-6 py-3 bg-teal-600 dark:bg-teal-500 hover:bg-teal-700 dark:hover:bg-teal-400 text-white dark:text-slate-900 font-bold rounded-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg dark:hover:shadow-[0_0_15px_rgba(20,184,166,0.4)] focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900"
             >
               Unduh CV
+            </a>
+            <a
+              href="#proyek"
+              className="px-6 py-3 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-900 dark:text-white font-medium rounded-lg border border-slate-300 dark:border-slate-700 transition-all duration-300"
+            >
+              Lihat Proyek
             </a>
             <a 
               href="https://github.com/Langgengprayitno" 

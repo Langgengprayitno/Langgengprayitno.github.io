@@ -1,4 +1,3 @@
-import React from 'react';
 
 const Skills = () => {
   // Data keahlian disesuaikan dengan CV kamu
@@ -17,7 +16,7 @@ const Skills = () => {
     },
     {
       title: "Alat & Konsep",
-      skills: ["Git/GitHub", "Deployment cPanel & SSL", "Technical SEO", "PHPUnit", "Analisis kebutuhan", "ERP (dasar)", "Data Mining (dasar)"]
+      skills: ["Git/GitHub", "Deployment cPanel & SSL", "Technical SEO", "PHPUnit", "Analisis kebutuhan"]
     }
   ];
 

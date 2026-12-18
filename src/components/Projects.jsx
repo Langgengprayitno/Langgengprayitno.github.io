@@ -1,4 +1,3 @@
-import React from 'react';
 
 const Projects = () => {
   const projectList = [
@@ -56,24 +55,13 @@ const Projects = () => {
       github: "https://github.com/Langgengprayitno/Simple-E-Learning",
       demo: "",
       isUpcoming: false
-    },
-    {
-      id: 6,
-      title: "Proyek Berikutnya: Laravel REST API + React",
-      role: "Fullstack Developer",
-      problem: "Tahap perencanaan dan riset kebutuhan sistem.",
-      solution: "Akan mengimplementasikan sistem backend yang tangguh dengan Laravel dan antarmuka modern interaktif menggunakan React JS.",
-      tech: ["Laravel", "React JS", "REST API", "MySQL"],
-      github: "https://github.com/Langgengprayitno",
-      demo: "",
-      isUpcoming: true
     }
   ];
 
   return (
     <section id="proyek" className="py-20 bg-gray-900 text-gray-200">
       <div className="max-w-6xl mx-auto px-6">
-        <h2 className="text-3xl font-bold text-center text-blue-400 mb-12">
+        <h2 className="text-3xl font-bold text-center text-teal-400 mb-12">
           Proyek &amp; Portofolio
         </h2>
 
@@ -88,7 +76,7 @@ const Projects = () => {
               }`}
             >
               <h3 className="text-xl font-bold text-white mb-1">{project.title}</h3>
-              <p className="text-blue-400 text-sm font-semibold mb-4">Peran: {project.role}</p>
+              <p className="text-teal-400 text-sm font-semibold mb-4">Peran: {project.role}</p>
 
               <div className="flex-grow space-y-3 mb-6">
                 <div>
@@ -120,7 +108,7 @@ const Projects = () => {
                     href={project.demo}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center w-full bg-blue-600 hover:bg-blue-500 text-white font-medium py-2 rounded transition-colors duration-200"
+                    className="inline-flex items-center justify-center w-full bg-teal-600 hover:bg-teal-500 text-white font-medium py-2 rounded transition-colors duration-200"
                   >
                     <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
